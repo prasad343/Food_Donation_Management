@@ -1,0 +1,38 @@
+.footer {
+    background-color: #001f3d; /* Dark Navy Blue background */
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  
+  .footer-content div {
+    width: 45%; /* Give each section some width */
+  }
+  
+  .footer h3 {
+    margin-top: 0;
+    font-size: 1.25rem;
+    color: rgb(134, 197, 64); /* Use the same green color for headings */
+  }
+  
+  .footer p {
+    font-size: 1rem;
+    margin: 5px 0;
+  }
+  
+  .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.3); /* Optional divider line */
+    padding-top: 10px;
+  }
+  
+  .footer-bottom p {
+    font-size: 0.875rem;
+    color: rgba(255, 255, 255, 0.7); /* Lighter color for copyright */
+  }
+  

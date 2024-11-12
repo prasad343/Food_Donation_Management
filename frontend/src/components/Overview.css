@@ -1,0 +1,180 @@
+/* Overview container with full screen background */
+.overview-container {
+  position: relative;
+  width: 100%;
+  height: 85.8vh;
+  background-image: url('../assets/images/homebg3.jpg'); /* Replace with your image */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Overlay for blur effect */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Dark overlay */
+  backdrop-filter: blur(8px);
+  z-index: 1;
+}
+
+/* Main content styling */
+.overview-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 85%;
+  padding: 20px;
+}
+
+/* Heading and Text Animation */
+.overview-text-green {
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #1abc9c;
+  animation: fadeInUp 2s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Features Section Styling */
+.features-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 10px;
+  padding: 20px;
+  width: 45%;
+  color: white;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  animation: fadeInUp 1.5s ease-in-out;
+  margin-bottom: 20px; /* Add space between blocks */
+}
+
+.feature-card h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #1abc9c;
+}
+
+.feature-content p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #ddd;
+}
+
+/* Food Donation Animation */
+.food-donation-animation {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+}
+
+.donation-hand {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: handAnimation 2s ease-in-out infinite;
+}
+
+
+
+@keyframes handAnimation {
+  0% {
+    transform: translateY(-20px);
+  }
+  50% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-20px);
+  }
+}
+
+/* Smart Delivery Animation (Removed image) */
+.smart-delivery-animation {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+  position: relative;
+  animation: bikeAnimation 3s ease-in-out infinite;
+}
+
+.delivery-bike {
+  position: relative;
+  height: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.delivery-bike-image{
+  height: 250px;
+    width: 500px;
+    margin-top: 20px;
+}
+.food-donation-image{
+  height: 300px;
+    width: 500px;
+    margin-top: 80px;
+
+}
+
+
+.delivery-person {
+  position: absolute;
+  top: -30px;
+  width: 20px;
+  height: 40px;
+ 
+  border-radius: 5px;
+}
+
+/* Animation to move the delivery person (bike) */
+@keyframes bikeMove {
+  0% {
+    left: -100px;
+  }
+  50% {
+    left: 50%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .feature-card {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}

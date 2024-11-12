@@ -1,0 +1,44 @@
+.orders-section {
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: 76vh;
+  }
+  
+  .orders-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .orders-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .orders-section table th,
+  .orders-section table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+  }
+  
+  .orders-section table th {
+    background-color: #4CAF50;
+    color: white;
+  }
+  
+  .orders-section table td {
+    background-color: #fff;
+    color: #333;
+  }
+  
+  .orders-section table tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+  
+  .orders-section table td {
+    font-size: 14px;
+  }
+  
