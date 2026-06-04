@@ -154,4 +154,4 @@ Deployment on cloud platform
 
 Siddhi Agarwal
 B.Tech Computer Science & Engineering
-MIT World Peace University
+MIT World Peace University, Pune
