@@ -152,6 +152,6 @@ Deployment on cloud platform
 
 🧑‍💻 Author
 
-Siddhi Agarwal
+Prasad Patil  
 B.Tech Computer Science & Engineering
 MIT World Peace University, Pune
